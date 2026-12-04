@@ -1,0 +1,17 @@
+.DS_Store
+._*
+# Mac-side previews
+preview*.html
+preview*.png
+weather.csv
+# This household's own settings (see config.sh)
+extensions/dashboard/config.local.sh
+# Written on the Kindle (everything else it writes goes to /tmp/dashboard, in RAM)
+extensions/dashboard/saved
+extensions/dashboard/autostart
+extensions/dashboard/log.txt
+extensions/dashboard/utc_offset
+extensions/dashboard/probe.txt
+extensions/dashboard/touch-*.bin
+extensions/dashboard/run/
+__pycache__/

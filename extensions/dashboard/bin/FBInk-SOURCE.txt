@@ -1,0 +1,14 @@
+fbink in this folder is the unmodified PW2/bin/fbink from the official FBInk v1.25.0
+Kindle package by NiLuJe (GPLv3, see FBInk-LICENSE and FBInk-CREDITS).
+
+Sources:  https://github.com/NiLuJe/FBInk (tag v1.25.0)
+Package:  FBInk-v1.25.0-kindle.tar.gz, attached to the first post of
+          https://www.mobileread.com/forums/showthread.php?t=299620
+
+SHA-256 as downloaded on 2026-11-21:
+1a1368671cb39f90cac337cf8e9ccea188bb82ff3c855a9c55d21cdc85c79a8d  FBInk-v1.25.0-kindle.tar.gz
+b6e9b97f7f9f2945d7792674420f5767d9a2ff437a9e6b96893bf03f4ad027c4  PW2/bin/fbink
+
+The PW2 build is for Kindles on the Wario platform and later with firmware older than
+5.16.3 (Paperwhite 2/3, Basic 7th/8th gen, Voyage, Oasis...). Other devices need the K5 or
+K3 build from the same package.
